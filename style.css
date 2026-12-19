@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#10243c, #263c58);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header {
+    background: #111d2b;
+    padding: 18px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+h1 {
+    color: #ffb52e;
+    font-size: 26px;
+}
+
+.wallet {
+    font-size: 19px;
+}
+
+.screen {
+    width: 95%;
+    max-width: 950px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #20354d;
+    border: 2px solid #49627d;
+    border-radius: 15px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+h2 {
+    color: #ffc04c;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin: 20px 0;
+    color: #ffcc66;
+}
+
+p {
+    margin: 15px;
+}
+
+button {
+    background: linear-gradient(#ffbd43, #ec7900);
+    color: #1c1c1c;
+    border: none;
+    padding: 13px 20px;
+    margin: 8px;
+    border-radius: 9px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    touch-action: none;
+}
+
+button:hover {
+    filter: brightness(1.15);
+    transform: scale(1.03);
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #7dd4f5;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+.game-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.game-buttons button {
+    min-width: 110px;
+    min-height: 55px;
+}
+
+#nitro {
+    background: linear-gradient(#52d9ff, #087cce);
+    color: white;
+}
+
+#brake {
+    background: linear-gradient(#ff6565, #b51d1d);
+    color: white;
+}
+
+#accelerate {
+    background: linear-gradient(#70e66a, #198c32);
+    color: white;
+}
+
+.vehicle-card,
+.map-card,
+.mission-card {
+    background: #314b67;
+    border: 1px solid #6984a0;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+.vehicle-card h3 {
+    margin: 5px;
+}
+
+.vehicle-card p,
+.map-card p {
+    margin: 8px;
+}
+
+.selected {
+    border: 2px solid #ffc04c;
+}
+
+@media(max-width: 600px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    .screen {
+        padding: 12px;
+    }
+
+    .stats {
+        font-size: 13px;
+    }
+
+    button {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
