@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hill Climbing 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏎️ HILL CLIMBING 3</h1>
+    <div class="wallet">
+        🪙 <span id="coins">0</span>
+        💎 <span id="gems">0</span>
+    </div>
+</header>
+
+<main>
+    <section id="menu" class="screen">
+        <h2>WELCOME RACER!</h2>
+        <p>Explore hills, collect coins and upgrade your vehicles.</p>
+        <button onclick="startGame()">PLAY GAME</button>
+        <button onclick="showGarage()">GARAGE</button>
+        <button onclick="showMissions()">MISSIONS</button>
+        <button onclick="showMaps()">MAPS</button>
+    </section>
+
+    <section id="game" class="screen hidden">
+
+        <div class="stats">
+            <span>🪙 <b id="runCoins">0</b></span>
+            <span>📏 <b id="distance">0</b> m</span>
+            <span>⛽ <b id="fuel">100</b>%</span>
+        </div>
+
+        <canvas id="gameCanvas" width="950" height="480"></canvas>
+
+        <div class="game-buttons">
+            <button id="brake">◀ BRAKE</button>
+            <button id="nitro">⚡ NITRO</button>
+            <button id="accelerate">ACCELERATE ▶</button>
+        </div>
+
+        <button onclick="togglePause()" id="pauseButton">PAUSE</button>
+        <button onclick="goHome()">HOME</button>
+    </section>
+
+    <section id="garage" class="screen hidden">
+        <h2>🚗 GARAGE</h2>
+        <div id="vehicleList"></div>
+        <h3>UPGRADES</h3>
+        <p>Engine: <span id="engineLevel"></span></p>
+        <button onclick="upgrade('engine')">UPGRADE ENGINE</button>
+        <p>Suspension: <span id="suspensionLevel"></span></p>
+        <button onclick="upgrade('suspension')">UPGRADE SUSPENSION</button>
+        <p>Fuel tank: <span id="fuelLevel"></span></p>
+        <button onclick="upgrade('fuel')">UPGRADE FUEL</button>
+        <button onclick="goHome()">BACK</button>
+    </section>
+
+    <section id="missions" class="screen hidden">
+        <h2>🏆 MISSIONS</h2>
+        <div id="missionList"></div>
+        <button onclick="goHome()">BACK</button>
+    </section>
+
+    <section id="maps" class="screen hidden">
+        <h2>🌍 SELECT MAP</h2>
+        <div id="mapList"></div>
+        <button onclick="goHome()">BACK</button>
+    </section>
+
+    <section id="gameOver" class="screen hidden">
+        <h2>GAME OVER!</h2>
+        <p>Distance: <span id="finalDistance">0</span> m</p>
+        <p>Coins collected: <span id="finalCoins">0</span></p>
+        <button onclick="startGame()">RETRY</button>
+        <button onclick="goHome()">HOME</button>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
